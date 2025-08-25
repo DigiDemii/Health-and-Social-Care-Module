@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":600,"text":"Hello, I'm Nelly and I'm going to be guiding you through\r\nyour \"Introduction to AI in Health and Social Care\""},{"start":5684,"text":"course today."},{"start":7290,"text":"By the end of this module, you will be able to:"},{"start":10405,"text":"State what AI is in simple terms"},{"start":13195,"text":"Explain how AI works"},{"start":15427,"text":"Describe how an AI symptom checker works"},{"start":18496,"text":"Recognise benefits and risks of using AI symptom checkers"},{"start":22725,"text":"and finally, you will practice using a simulated AI\r\nsymptom checker for yourself."},{"start":28509,"text":"Let's get started!"}]}]};
+    window.globalLoadJsAsset('story_content/5r2BTpiddDN_transcripts.js', JSON.stringify(data));
+})();

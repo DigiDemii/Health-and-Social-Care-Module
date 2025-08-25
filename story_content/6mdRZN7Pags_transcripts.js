@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":600,"text":"Think about a time you have wanted to translate a\r\nword or phrase."},{"start":4272,"text":"You probably head over to Google Translate, type the\r\nword or phrase into it, select the language you want"},{"start":10031,"text":"to translate to, and then hit the translate button."},{"start":13517,"text":"In a flash, you are provided with what you were looking\r\nfor."},{"start":17328,"text":"Natural language processing works in a similar way,"},{"start":20447,"text":"through interaction with humans, the AI learns what\r\nkeywords are of importance, then uses those keywords"},{"start":25985,"text":"to search through its library to provide the user\r\nwith the information they are looking for."},{"start":30853,"text":"In time,"},{"start":31789,"text":"and through lots of interactions with humans,"},{"start":34536,"text":"the AI can even learn tone of voice,"},{"start":36865,"text":"slang,"},{"start":37708,"text":"and internet speak."}]}]};
+    window.globalLoadJsAsset('story_content/6mdRZN7Pags_transcripts.js', JSON.stringify(data));
+})();

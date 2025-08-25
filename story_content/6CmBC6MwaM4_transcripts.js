@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":600,"text":"Machine Learning is the way AI learns from data."},{"start":4136,"text":"Instead of being told every single rule, it looks\r\nat lots of examples, spots patterns, and uses those"},{"start":9964,"text":"patterns to make predictions in new situations."},{"start":13384,"text":"Imagine teaching a child to recognise dogs."},{"start":15910,"text":"You don't explain every detail — you just show them\r\nlots of dog pictures."},{"start":20340,"text":"After seeing enough, they can spot a dog even if it's\r\na new breed!"},{"start":24201,"text":"Machine Learning works the same way; it learns from\r\nexamples, not step-by-step instructions."}]}]};
+    window.globalLoadJsAsset('story_content/6CmBC6MwaM4_transcripts.js', JSON.stringify(data));
+})();

@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":600,"text":"AI can bring some real benefits to health and social\r\ncare."},{"start":4207,"text":"First, it provides fast support; checking symptoms\r\nin seconds, like having a health assistant available"},{"start":9931,"text":"24/7."},{"start":10820,"text":"Second, it helps reduce the workload for doctors and\r\nnurses by handling routine checks, so they can focus"},{"start":16683,"text":"on urgent care."},{"start":18082,"text":"Third, it's consistent; giving the same answer every\r\ntime, which helps reduce human error."},{"start":23533,"text":"And finally, it improves accessibility, meaning patients\r\nin remote areas can still get quick advice."},{"start":29856,"text":"Think of AI like a triage nurse who never sleeps;\r\nalways ready to give initial advice anytime, anywhere,"},{"start":36149,"text":"so staff can concentrate on the patients who need\r\nthem most."}]}]};
+    window.globalLoadJsAsset('story_content/6Gi4L0sxGkM_transcripts.js', JSON.stringify(data));
+})();

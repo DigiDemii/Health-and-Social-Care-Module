@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":600,"text":"Well done!"},{"start":1539,"text":"You have now completed the course!"},{"start":3647,"text":"Do you feel more comfortable with AI and its benefits\r\nwithin health and social care?"},{"start":8433,"text":"Now you are at the end of this module, you should\r\nbe able to:"},{"start":11873,"text":"State what AI is in simple terms"},{"start":14663,"text":"Explain how AI works"},{"start":16849,"text":"Describe how an AI symptom checker works"},{"start":19871,"text":"Recognise benefits and risks of using AI symptom checkers"},{"start":24008,"text":"and finally, you have practiced using a simulated\r\nAI symptom checker for yourself."},{"start":29837,"text":"Thank you for taking the time to work through this\r\ncourse with me, I hope what you have learned today"},{"start":34527,"text":"has given you more confidence and has helped you to\r\nfeel more comfortable using AI at work."}]}]};
+    window.globalLoadJsAsset('story_content/6cp0CxpdPYU_transcripts.js', JSON.stringify(data));
+})();

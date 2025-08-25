@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":600,"text":"Welcome to this learning module,"},{"start":2371,"text":"I am Nelly and I will be your instructor throughout\r\nthe course."},{"start":6136,"text":"Throughout the module you will experience talking\r\nsegments like this one,"},{"start":9952,"text":"animations, and interactive elements."},{"start":12431,"text":"When each slide is complete, a button will appear\r\nfor you to continue onto the next slide or section."},{"start":18425,"text":"At the top of this player you will find the resources\r\nbutton, where you can find some additional learning"},{"start":23232,"text":"documents and helpful links."},{"start":25626,"text":"On the left you will find everything you will be working\r\nthrough on the course."},{"start":29499,"text":"You can also find the glossary, so you have easy access\r\nto some of the more tricky words or acronyms."},{"start":35772,"text":"I hope you enjoy your time on this course!"}]}]};
+    window.globalLoadJsAsset('story_content/6Nmn2tgFkhW_transcripts.js', JSON.stringify(data));
+})();

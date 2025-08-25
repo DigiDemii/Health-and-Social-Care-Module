@@ -1,0 +1,1 @@
+window.globalLoadJsAsset('story_content/61Dvc3eW7LD_captions.js', {"captions":[{"langCode":"en-US","data":"WEBVTT%0D%0A%0D%0ANOTE%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%203.103.35263.0%0D%0A%0D%0A00:00:00.600%20--%3E%2000:00:02.829%0D%0AWhy%20use%20AI%20in%20health%20and%20social%20care?%0D%0A%0D%0A"}]})

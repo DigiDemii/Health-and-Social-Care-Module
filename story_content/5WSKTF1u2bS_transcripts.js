@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":600,"text":"Imagine a computer."},{"start":2103,"text":"It is sat idle,"},{"start":3364,"text":"with no information and no ability to think."},{"start":6572,"text":"A user asks it a question, but with no information\r\nto pull from, it cannot answer."},{"start":11945,"text":"Eventually, some users feed the computer with information,"},{"start":15342,"text":"photos, documents, even their own words by speaking\r\nto it."},{"start":19757,"text":"Through this learning, the computer gains a library\r\nof information, and the ability to answer any questions"},{"start":25516,"text":"a user asks it."},{"start":27470,"text":"This is artificial intelligence,"},{"start":29427,"text":"the ability for a computer to learn,"},{"start":31571,"text":"think,"},{"start":32367,"text":"and answer."}]}]};
+    window.globalLoadJsAsset('story_content/5WSKTF1u2bS_transcripts.js', JSON.stringify(data));
+})();
